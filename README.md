@@ -29,10 +29,13 @@ A AI tool to **assess the adverse societal impact of social media** by classifyi
 ## 📊 Demo Screenshots  
 
 ### 🔹 Model Performance & Text Classification
-![Demo 1](https://github.com/user-attachments/assets/d646e0d6-6a1a-4e18-809e-a076893f1e0e)
+![Demo 1](https://github.com/user-attachments/assets/3771901b-2d92-4166-80b4-ce91a80e93e0)
+
+
 
 ### 🔹 Enhanced UI Prototype
-![Demo 2](https://github.com/user-attachments/assets/0a4f877b-b06f-4d4d-9015-259b7265c1be)
+![Demo 2](https://github.com/user-attachments/assets/fb0e5a92-bbdf-4162-8b92-662ada097566)
+
 
 ---
 
